@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Monrovia Weather Dashboard - Enhanced</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div class="container">
+        <h1>Weather Dashboard – Monrovia Focus 🌴</h1>
+        
+        <div class="search-section">
+            <input type="text" id="city-input" placeholder="City (default: Monrovia)" value="Monrovia">
+            <button id="search-btn">Search</button>
+        </div>
+
+        <div id="loading" class="loading">Loading weather for Monrovia...</div>
+        <div id="error" class="error" style="display:none;"></div>
+
+        <div id="current-weather" style="display:none;">
+            <h2 id="city-name"></h2>
+            <p class="temp" id="current-temp"></p>
+            <p id="description"></p>
+            <p>Humidity: <span id="humidity"></span>% | Wind: <span id="wind"></span> m/s</p>
+        </div>
+
+        <div class="toggle-view">
+            <button id="list-view-btn" class="active">List View</button>
+            <button id="chart-view-btn">Chart View</button>
+        </div>
+
+        <div id="forecast-list" class="forecast-grid" style="display:none;"></div>
+        <div id="forecast-chart" style="display:none; height: 400px;">
+            <canvas id="tempChart"></canvas>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
